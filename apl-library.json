@@ -1,0 +1,20 @@
+{
+  "name": "flask_seasurf",
+  "package": "Flask-SeaSurf",
+  "version": "1.0.0",
+  "title": "مكتبة flask_seasurf — مكتبة flask_seasurf للغة APL للغة APL",
+  "description": "مكتبة flask_seasurf للغة APL. كلمات عربية للغة APL تلف حزمة flask_seasurf.",
+  "entry": "flask_seasurf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-SeaSurf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_seasurf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_seasurf"
+}
