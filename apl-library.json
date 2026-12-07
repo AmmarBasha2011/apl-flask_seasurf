@@ -2,7 +2,7 @@
   "name": "flask_seasurf",
   "package": "Flask-SeaSurf",
   "version": "1.0.0",
-  "title": "مكتبة flask_seasurf — مكتبة flask_seasurf للغة APL للغة APL",
+  "title": "مكتبة flask_seasurf للغة APL",
   "description": "مكتبة flask_seasurf للغة APL. كلمات عربية للغة APL تلف حزمة flask_seasurf.",
   "entry": "flask_seasurf_funcs.py",
   "license": "PSF-2.0",
