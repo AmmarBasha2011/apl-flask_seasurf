@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة flask_seasurf للغة APL
 
 مكتبة flask_seasurf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_seasurf`.
